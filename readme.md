@@ -20,5 +20,3 @@ The project demonstrates how to build a production-oriented data platform using 
   <img src="./End-to-End Trading Data Platform.png" alt="Trading Company Architecture" width="100%">
 </p>
 
-## Dashboard Details
-<img src="https://dbc-90ef977a-f216.cloud.databricks.com/dashboardsv3/01f1f6eb070c163fb50fa57c25d2970d/published?o=1262615664246871&view=fullscreen&f_ea1486ea%7Estockout-watch=%257B%2522columns%2522%253A%255B%2522columns_0%2522%255D%252C%2522rows%2522%253A%255B%255B%2522Helios%2520Prime%2522%255D%255D%257D" alt="Sales DashBoard">
