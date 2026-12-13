@@ -15,4 +15,7 @@ The project demonstrates how to build a production-oriented data platform using 
 **Objective:** Demonstrate a real-world Lakehouse implementation that brings together modern data engineering, workflow orchestration, AI-powered analytics, and operational monitoring into a unified platform.
 
 ## Architecture Diagram
-https://github.com/SAI-MOHAN-B/End-to-End-Trading-Company-Data-AI-Platform/blob/main/End-to-End%20Trading%20Data%20Platform.png
+
+<p align="center">
+  <img src="./End-to-End Trading Data Platform.png" alt="Trading Company Architecture" width="100%">
+</p>
